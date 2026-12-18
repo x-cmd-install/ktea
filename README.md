@@ -41,18 +41,18 @@ Total: **25,406** lines of code across **185** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 64 · **Open PRs**: 7 · **Closed issues**: 55 · **Open issues**: 25 · **Commits**: 215
+- **Releases**: 27 · **Merged PRs**: 64 · **Open PRs**: 8 · **Closed issues**: 55 · **Open issues**: 25 · **Commits**: 215
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 2 | 0 | 0 | 1 |
-| last60d | 2026-10-18 | 3 | 14 | 6 | 2 | 0 | 17 |
-| 90d | 2026-09-18 | 4 | 17 | 6 | 2 | 0 | 26 |
-| last180d | 2026-06-20 | 4 | 17 | 6 | 2 | 0 | 26 |
-| 360d | 2025-12-22 | 8 | 30 | 6 | 4 | 3 | 44 |
-| last720d | 2024-12-27 | 27 | 64 | 7 | 55 | 25 | 215 |
+| 30d | 2026-11-18 | 0 | 2 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-19 | 3 | 8 | 7 | 2 | 0 | 17 |
+| 90d | 2026-09-19 | 4 | 17 | 7 | 2 | 0 | 26 |
+| last180d | 2026-06-21 | 4 | 17 | 7 | 2 | 0 | 26 |
+| 360d | 2025-12-23 | 8 | 30 | 7 | 4 | 3 | 44 |
+| last720d | 2024-12-28 | 27 | 64 | 8 | 55 | 25 | 215 |
 
 ## Release assets
 
@@ -78,6 +78,14 @@ Total: **25,406** lines of code across **185** files in the top 5 languages.
 | [ktea_linux_arm64.pkg.tar.zst](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm64.pkg.tar.zst) | 6.0 MiB | `native/linux/arm64` |
 | [ktea_linux_arm64.rpm](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm64.rpm) | 6.3 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/ktea). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `HEAD` | 🔄 rolling |
+
 ## Improve this data
 
 Install metadata for ktea lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ktea` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +95,4 @@ Install metadata for ktea lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:22:26Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:35:42Z._
