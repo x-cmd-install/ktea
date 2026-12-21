@@ -14,11 +14,11 @@ x install ktea
 
 ## Code insight
 
-Total: **29,696** lines of code across **219** files in the top 5 languages.
+Total: **29,930** lines of code across **220** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,156 | 1,323 | 4,771 | 209 |
+| Go | 29,390 | 1,339 | 4,808 | 210 |
 | Yaml | 337 | 22 | 16 | 5 |
 | Sh | 124 | 16 | 29 | 3 |
 | Makefile | 42 | 2 | 14 | 1 |
@@ -32,27 +32,27 @@ Total: **29,696** lines of code across **219** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.2` (2026-11-06)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 448 · **Forks**: 21 · **Open issues**: 80 · **Contributors**: 12
+- **Stars**: 448 · **Forks**: 21 · **Open issues**: 80 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 76 · **Open PRs**: 3 · **Closed issues**: 58 · **Open issues**: 22 · **Commits**: 266
+- **Releases**: 27 · **Merged PRs**: 83 · **Open PRs**: 7 · **Closed issues**: 62 · **Open issues**: 18 · **Commits**: 274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 13 | 3 | 0 | 0 | 42 |
-| last60d | 2026-10-21 | 3 | 20 | 3 | 2 | 0 | 67 |
-| 90d | 2026-09-21 | 4 | 29 | 3 | 2 | 0 | 77 |
-| last180d | 2026-06-23 | 4 | 29 | 3 | 2 | 0 | 77 |
-| 360d | 2025-12-25 | 8 | 42 | 3 | 4 | 3 | 95 |
-| last720d | 2024-12-30 | 27 | 76 | 3 | 58 | 22 | 266 |
+| 30d | 2026-11-21 | 0 | 20 | 7 | 0 | 0 | 49 |
+| last60d | 2026-10-22 | 3 | 27 | 7 | 2 | 0 | 75 |
+| 90d | 2026-09-22 | 4 | 36 | 7 | 2 | 0 | 85 |
+| last180d | 2026-06-24 | 4 | 36 | 7 | 2 | 0 | 85 |
+| 360d | 2025-12-26 | 8 | 49 | 7 | 6 | 1 | 103 |
+| last720d | 2024-12-31 | 27 | 83 | 7 | 62 | 18 | 274 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ktea lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:16:28Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:52:56Z._
