@@ -14,14 +14,14 @@ x install ktea
 
 ## Code insight
 
-Total: **29,930** lines of code across **220** files in the top 5 languages.
+Total: **36,514** lines of code across **274** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,390 | 1,339 | 4,808 | 210 |
+| Go | 35,947 | 1,773 | 5,831 | 264 |
 | Yaml | 337 | 22 | 16 | 5 |
-| Sh | 124 | 16 | 29 | 3 |
-| Makefile | 42 | 2 | 14 | 1 |
+| Sh | 120 | 18 | 30 | 3 |
+| Makefile | 44 | 3 | 15 | 1 |
 | Bitbake | 34 | 0 | 2 | 1 |
 
 ## Source
@@ -32,7 +32,7 @@ Total: **29,930** lines of code across **220** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.2` (2026-11-06)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 19
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **29,930** lines of code across **220** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 83 · **Open PRs**: 7 · **Closed issues**: 62 · **Open issues**: 18 · **Commits**: 274
+- **Releases**: 27 · **Merged PRs**: 92 · **Open PRs**: 4 · **Closed issues**: 64 · **Open issues**: 16 · **Commits**: 324
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 20 | 7 | 0 | 0 | 49 |
-| last60d | 2026-10-22 | 3 | 27 | 7 | 2 | 0 | 75 |
-| 90d | 2026-09-22 | 4 | 36 | 7 | 2 | 0 | 85 |
-| last180d | 2026-06-24 | 4 | 36 | 7 | 2 | 0 | 85 |
-| 360d | 2025-12-26 | 8 | 49 | 7 | 6 | 1 | 103 |
-| last720d | 2024-12-31 | 27 | 83 | 7 | 62 | 18 | 274 |
+| 30d | 2026-11-22 | 0 | 29 | 4 | 0 | 0 | 92 |
+| last60d | 2026-10-23 | 3 | 36 | 4 | 2 | 0 | 125 |
+| 90d | 2026-09-23 | 4 | 45 | 4 | 2 | 0 | 135 |
+| last180d | 2026-06-25 | 4 | 45 | 4 | 2 | 0 | 135 |
+| 360d | 2025-12-27 | 8 | 58 | 4 | 7 | 0 | 153 |
+| last720d | 2025-01-01 | 27 | 92 | 4 | 64 | 16 | 324 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ktea lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:52:56Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:22:20Z._
