@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7136677,
       "digest": "sha256:012d1c9e406df7dda26ba403b93a741bb5a7baea5d09813970181810d3d57597",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-06T21:51:30Z",
       "updated_at": "2026-11-06T21:51:31Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7021936,
       "digest": "sha256:1411f564d31e8e3523a601f83eab6aafe668df7e9774ed2cce5109e2df87f740",
-      "download_count": 106,
+      "download_count": 108,
       "created_at": "2026-11-06T21:51:32Z",
       "updated_at": "2026-11-06T21:51:32Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_linux_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7312998,
       "digest": "sha256:3c3756a9c489a594d1ebbd01d7b5cda776a17b7a29b58f046d0264bb0787af23",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-06T21:51:33Z",
       "updated_at": "2026-11-06T21:51:34Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_amd64.apk"
