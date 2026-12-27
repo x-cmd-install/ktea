@@ -14,14 +14,14 @@ x install ktea
 
 ## 代码洞察
 
-合计: **47,616** 行代码（覆盖前 5 种语言、共 **336** 个文件）。
+合计: **47,642** 行代码（覆盖前 5 种语言、共 **337** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Go | 46,991 | 2,504 | 7,574 | 325 |
 | Yaml | 380 | 30 | 19 | 6 |
-| Sh | 122 | 20 | 31 | 3 |
-| Makefile | 57 | 3 | 17 | 1 |
+| Sh | 146 | 24 | 41 | 4 |
+| Makefile | 59 | 3 | 18 | 1 |
 | Bitbake | 34 | 0 | 2 | 1 |
 
 ## 源代码
@@ -31,52 +31,52 @@ x install ktea
 
 ## 发布
 
-- **最新版本**: `v0.9.2` (2026-11-06)
-- **最近提交**: 2026-12-25
+- **最新版本**: `v1.0.1` (2026-12-26)
+- **最近提交**: 2026-12-26
 - **Release 含资产**: 19 个
 
 ## 流行度
 
-- **Star**: 449 · **Fork**: 21 · **开放 issue**: 80 · **贡献者**: 13
+- **Star**: 451 · **Fork**: 23 · **开放 issue**: 81 · **贡献者**: 14
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 114 · **开放 PR**: 0 · **已关闭 issue**: 72 · **开放 issue**: 8 · **提交数**: 363
+- **发布数**: 29 · **已合并 PR**: 115 · **开放 PR**: 0 · **已关闭 issue**: 73 · **开放 issue**: 8 · **提交数**: 366
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 50 | 0 | 0 | 0 | 131 |
-| last60d | 2026-10-27 | 3 | 56 | 0 | 2 | 0 | 164 |
-| 90d | 2026-09-27 | 4 | 67 | 0 | 2 | 0 | 174 |
-| last180d | 2026-06-29 | 4 | 67 | 0 | 2 | 0 | 174 |
-| 360d | 2025-12-31 | 8 | 80 | 0 | 7 | 0 | 192 |
-| last720d | 2025-01-05 | 27 | 114 | 0 | 72 | 8 | 360 |
+| 30d | 2026-11-27 | 2 | 51 | 0 | 1 | 0 | 134 |
+| last60d | 2026-10-28 | 5 | 57 | 0 | 3 | 0 | 166 |
+| 90d | 2026-09-28 | 6 | 68 | 0 | 3 | 0 | 177 |
+| last180d | 2026-06-30 | 6 | 68 | 0 | 3 | 0 | 177 |
+| 360d | 2026-01-01 | 10 | 81 | 0 | 8 | 0 | 195 |
+| last720d | 2025-01-06 | 29 | 115 | 0 | 72 | 8 | 361 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ktea_0.9.2_checksums.txt](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_checksums.txt) | 1.6 KiB | `other` |
-| [ktea_0.9.2_darwin_amd64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_darwin_amd64.tar.gz) | 6.8 MiB | `native/darwin/x64` |
-| [ktea_0.9.2_darwin_arm64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_darwin_arm64.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
-| [ktea_0.9.2_linux_amd64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_linux_amd64.tar.gz) | 6.7 MiB | `native/linux/x64` |
-| [ktea_0.9.2_linux_arm.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_linux_arm.tar.gz) | 6.5 MiB | `native/linux/arm` |
-| [ktea_0.9.2_linux_arm64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_linux_arm64.tar.gz) | 6.1 MiB | `native/linux/arm64` |
-| [ktea_0.9.2_windows_amd64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_windows_amd64.tar.gz) | 6.8 MiB | `native/win/x64` |
-| [ktea_0.9.2_windows_arm64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_0.9.2_windows_arm64.tar.gz) | 6.2 MiB | `native/win/arm64` |
-| [ktea_linux_amd64.apk](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_amd64.apk) | 7.0 MiB | `native/linux/x64` |
-| [ktea_linux_amd64.deb](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_amd64.deb) | 6.7 MiB | `native/linux/x64` |
-| [ktea_linux_amd64.pkg.tar.zst](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_amd64.pkg.tar.zst) | 6.7 MiB | `native/linux/x64` |
-| [ktea_linux_amd64.rpm](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_amd64.rpm) | 6.9 MiB | `native/linux/x64` |
-| [ktea_linux_arm.apk](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm.apk) | 6.7 MiB | `native/linux/arm` |
-| [ktea_linux_arm.deb](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm.deb) | 6.5 MiB | `native/linux/arm` |
-| [ktea_linux_arm.rpm](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm.rpm) | 6.7 MiB | `native/linux/arm` |
-| [ktea_linux_arm64.apk](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm64.apk) | 6.3 MiB | `native/linux/arm64` |
-| [ktea_linux_arm64.deb](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm64.deb) | 6.1 MiB | `native/linux/arm64` |
-| [ktea_linux_arm64.pkg.tar.zst](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm64.pkg.tar.zst) | 6.0 MiB | `native/linux/arm64` |
-| [ktea_linux_arm64.rpm](https://github.com/jonas-grgt/ktea/releases/download/v0.9.2/ktea_linux_arm64.rpm) | 6.3 MiB | `native/linux/arm64` |
+| [ktea_1.0.1_checksums.txt](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_checksums.txt) | 1.6 KiB | `other` |
+| [ktea_1.0.1_darwin_amd64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_darwin_amd64.tar.gz) | 9.8 MiB | `native/darwin/x64` |
+| [ktea_1.0.1_darwin_arm64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_darwin_arm64.tar.gz) | 9.1 MiB | `native/darwin/arm64` |
+| [ktea_1.0.1_linux_amd64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_linux_amd64.tar.gz) | 9.6 MiB | `native/linux/x64` |
+| [ktea_1.0.1_linux_arm.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_linux_arm.tar.gz) | 9.2 MiB | `native/linux/arm` |
+| [ktea_1.0.1_linux_arm64.tar.gz](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_linux_arm64.tar.gz) | 8.7 MiB | `native/linux/arm64` |
+| [ktea_1.0.1_windows_amd64.zip](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_windows_amd64.zip) | 9.8 MiB | `native/win/x64` |
+| [ktea_1.0.1_windows_arm64.zip](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_windows_arm64.zip) | 8.8 MiB | `native/win/arm64` |
+| [ktea_linux_amd64.apk](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_amd64.apk) | 10.0 MiB | `native/linux/x64` |
+| [ktea_linux_amd64.deb](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_amd64.deb) | 9.6 MiB | `native/linux/x64` |
+| [ktea_linux_amd64.pkg.tar.zst](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_amd64.pkg.tar.zst) | 9.5 MiB | `native/linux/x64` |
+| [ktea_linux_amd64.rpm](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_amd64.rpm) | 9.9 MiB | `native/linux/x64` |
+| [ktea_linux_arm.apk](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm.apk) | 9.6 MiB | `native/linux/arm` |
+| [ktea_linux_arm.deb](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm.deb) | 9.2 MiB | `native/linux/arm` |
+| [ktea_linux_arm.rpm](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm.rpm) | 9.5 MiB | `native/linux/arm` |
+| [ktea_linux_arm64.apk](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.apk) | 9.1 MiB | `native/linux/arm64` |
+| [ktea_linux_arm64.deb](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.deb) | 8.7 MiB | `native/linux/arm64` |
+| [ktea_linux_arm64.pkg.tar.zst](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.pkg.tar.zst) | 8.5 MiB | `native/linux/arm64` |
+| [ktea_linux_arm64.rpm](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.rpm) | 9.0 MiB | `native/linux/arm64` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ ktea 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:11:19Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:58:44Z._
