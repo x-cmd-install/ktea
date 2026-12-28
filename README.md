@@ -32,27 +32,27 @@ Total: **47,642** lines of code across **337** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.1` (2026-12-26)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 451 · **Forks**: 23 · **Open issues**: 81 · **Contributors**: 14
+- **Stars**: 452 · **Forks**: 23 · **Open issues**: 81 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 115 · **Open PRs**: 0 · **Closed issues**: 73 · **Open issues**: 8 · **Commits**: 366
+- **Releases**: 29 · **Merged PRs**: 115 · **Open PRs**: 0 · **Closed issues**: 73 · **Open issues**: 8 · **Commits**: 367
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 51 | 0 | 1 | 0 | 134 |
-| last60d | 2026-10-28 | 5 | 57 | 0 | 3 | 0 | 166 |
-| 90d | 2026-09-28 | 6 | 68 | 0 | 3 | 0 | 177 |
-| last180d | 2026-06-30 | 6 | 68 | 0 | 3 | 0 | 177 |
-| 360d | 2026-01-01 | 10 | 81 | 0 | 8 | 0 | 195 |
-| last720d | 2025-01-06 | 29 | 115 | 0 | 72 | 8 | 361 |
+| 30d | 2026-11-28 | 2 | 51 | 0 | 1 | 0 | 135 |
+| last60d | 2026-10-29 | 5 | 57 | 0 | 3 | 0 | 167 |
+| 90d | 2026-09-29 | 6 | 68 | 0 | 3 | 0 | 178 |
+| last180d | 2026-07-01 | 6 | 68 | 0 | 3 | 0 | 178 |
+| 360d | 2026-01-02 | 10 | 81 | 0 | 8 | 0 | 196 |
+| last720d | 2025-01-07 | 29 | 115 | 0 | 69 | 8 | 359 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ktea lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:58:44Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:55:06Z._
