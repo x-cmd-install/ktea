@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1637,
       "digest": "sha256:f3cd6b56d0565be55029a99a65a7e708d4e30d28664c469f85fd4fa41ae6f58e",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-26T09:32:12Z",
       "updated_at": "2026-12-26T09:32:13Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10288480,
       "digest": "sha256:bdfaabb701b4aee9c018f07a3bdebbba5969355b1795f9b9d436082b03b54983",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-26T09:31:55Z",
       "updated_at": "2026-12-26T09:32:10Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9559220,
       "digest": "sha256:221ea1bd0b626c3953dbd3a3232e729bc4316f64464b670162a82e4bd2dd2b45",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-26T09:31:55Z",
       "updated_at": "2026-12-26T09:32:09Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10096294,
       "digest": "sha256:67b334df01bae9a8a177ac4a15ddeadef65f26d1fe8dceab0d6c6a8aafb7fbff",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-26T09:31:56Z",
       "updated_at": "2026-12-26T09:31:57Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 9153371,
       "digest": "sha256:82b4737758ba62de55dbc207850e56f49df4e6ef96e9b720ce24d20d25e15613",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-26T09:31:55Z",
       "updated_at": "2026-12-26T09:31:56Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10318928,
       "digest": "sha256:c6140d275873bb198b33e96ad86c02f902045161920c0dab3663bfb1110a6a23",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-26T09:31:58Z",
       "updated_at": "2026-12-26T09:31:59Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_windows_amd64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9234987,
       "digest": "sha256:a3e66ccbfcb8d2397b4c5affb25d99c258858d527b8ec2f065b7815bc097749f",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-26T09:31:57Z",
       "updated_at": "2026-12-26T09:32:09Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_1.0.1_windows_arm64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 10078032,
       "digest": "sha256:2c3ec96e812de07e852a9e28e82dc98824515afcaeac567787ab124aa7f6f13e",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-26T09:32:11Z",
       "updated_at": "2026-12-26T09:32:25Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_amd64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 9988592,
       "digest": "sha256:86b6b706046b648d9095d1a7f2b8f6b78a7b5a612dbcbf62161da4eedce157f5",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-26T09:32:09Z",
       "updated_at": "2026-12-26T09:32:22Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_amd64.pkg.tar.zst"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 10392812,
       "digest": "sha256:d489787101ac92cf3e251efa4fb169aec024c1101bf0f61bd403ebac8f6ca295",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-26T09:32:03Z",
       "updated_at": "2026-12-26T09:32:04Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_amd64.rpm"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 9140008,
       "digest": "sha256:1bd6cdceb5802703e20d4ecb9c325dd4c358fa2a659babf19becbf365f3663d3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-26T09:32:10Z",
       "updated_at": "2026-12-26T09:32:12Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 8942972,
       "digest": "sha256:068eae04048f098266ed3fb72e778ed686c655913dc4981ca6c9e305edb5a47e",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-26T09:32:09Z",
       "updated_at": "2026-12-26T09:32:10Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.pkg.tar.zst"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 9429703,
       "digest": "sha256:4be338cffc4062979f34b7493164c71556abeb343eeab880e55b04530cdc2a4f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-26T09:32:02Z",
       "updated_at": "2026-12-26T09:32:02Z",
       "browser_download_url": "https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.rpm"
