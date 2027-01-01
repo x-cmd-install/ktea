@@ -14,13 +14,13 @@ x install ktea
 
 ## Code insight
 
-Total: **47,642** lines of code across **337** files in the top 5 languages.
+Total: **47,638** lines of code across **337** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 46,991 | 2,504 | 7,574 | 325 |
-| Yaml | 380 | 30 | 19 | 6 |
-| Sh | 146 | 24 | 41 | 4 |
+| Yaml | 374 | 32 | 19 | 6 |
+| Sh | 148 | 25 | 40 | 4 |
 | Makefile | 59 | 3 | 18 | 1 |
 | Bitbake | 34 | 0 | 2 | 1 |
 
@@ -32,7 +32,7 @@ Total: **47,642** lines of code across **337** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.1` (2026-12-26)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 19
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **47,642** lines of code across **337** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 117 · **Open PRs**: 3 · **Closed issues**: 73 · **Open issues**: 8 · **Commits**: 369
+- **Releases**: 29 · **Merged PRs**: 119 · **Open PRs**: 1 · **Closed issues**: 73 · **Open issues**: 8 · **Commits**: 371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 52 | 3 | 1 | 0 | 137 |
-| last60d | 2026-11-01 | 5 | 59 | 3 | 3 | 0 | 169 |
-| 90d | 2026-10-02 | 6 | 70 | 3 | 3 | 0 | 180 |
-| last180d | 2026-07-04 | 6 | 70 | 3 | 3 | 0 | 180 |
-| 360d | 2026-01-05 | 10 | 83 | 3 | 8 | 0 | 198 |
-| last720d | 2025-01-10 | 29 | 117 | 3 | 67 | 8 | 355 |
+| 30d | 2026-12-02 | 2 | 54 | 1 | 1 | 0 | 139 |
+| last60d | 2026-11-02 | 5 | 60 | 1 | 3 | 0 | 171 |
+| 90d | 2026-10-03 | 6 | 72 | 1 | 3 | 0 | 182 |
+| last180d | 2026-07-05 | 6 | 72 | 1 | 3 | 0 | 182 |
+| 360d | 2026-01-06 | 10 | 85 | 1 | 8 | 0 | 200 |
+| last720d | 2025-01-11 | 29 | 119 | 1 | 67 | 8 | 357 |
 
 ## Release assets
 
@@ -78,14 +78,6 @@ Total: **47,642** lines of code across **337** files in the top 5 languages.
 | [ktea_linux_arm64.pkg.tar.zst](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.pkg.tar.zst) | 8.5 MiB | `native/linux/arm64` |
 | [ktea_linux_arm64.rpm](https://github.com/jonas-grgt/ktea/releases/download/v1.0.1/ktea_linux_arm64.rpm) | 9.0 MiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/ktea). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.0.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ktea lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ktea` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +87,4 @@ Install metadata for ktea lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:47:04Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:12:37Z._
