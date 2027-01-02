@@ -1,0 +1,138 @@
+about:
+  description: "Kafka TUI client"
+  license: Apache-2.0
+  homepage: 
+  head: e7619b5
+  archived: false
+  latestVersion: "v1.0.1"
+  latestRelease: "v1.0.1"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:43:24Z
+timeline:
+  created: 2024-12-26
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-26
+  lastRelease: 2026-12-26
+  lastPrerelease: 
+popularity:
+  star: 452
+  watcher: 2
+  fork: 23
+  release: 29
+  contributor: 14
+  pullRequest: 160
+  issue: 81
+language:
+  Go: 1772310
+  Shell: 5510
+  Makefile: 2953
+  Dockerfile: 66
+totalBytes: 1780839
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 2
+    mergedPR: 55
+    openPR: 0
+    closedIssue: 1
+    openIssue: 0
+    commit: 147
+  last60d:
+    since: 2026-11-03
+    release: 5
+    mergedPR: 61
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 179
+  last90d:
+    since: 2026-10-04
+    release: 6
+    mergedPR: 73
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 190
+  last180d:
+    since: 2026-07-06
+    release: 6
+    mergedPR: 73
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 190
+  last360d:
+    since: 2026-01-07
+    release: 10
+    mergedPR: 86
+    openPR: 0
+    closedIssue: 8
+    openIssue: 0
+    commit: 208
+  last720d:
+    since: 2025-01-12
+    release: 29
+    mergedPR: 120
+    openPR: 0
+    closedIssue: 67
+    openIssue: 8
+    commit: 365
+total:
+  release: 29
+  mergedPR: 120
+  openPR: 0
+  closedIssue: 73
+  openIssue: 8
+  commit: 379
+---
+path: /home/runner/.x-repo/github.com/jonas-grgt/ktea
+collectedAt: 2027-01-02T06:43:25Z
+loc:
+  Go:
+    code: 50741
+    comments: 2730
+    blanks: 8102
+    files: 354
+  Yaml:
+    code: 374
+    comments: 33
+    blanks: 19
+    files: 6
+  Sh:
+    code: 148
+    comments: 25
+    blanks: 40
+    files: 4
+  Makefile:
+    code: 59
+    comments: 3
+    blanks: 18
+    files: 1
+  Bitbake:
+    code: 34
+    comments: 0
+    blanks: 2
+    files: 1
+  Protobuf:
+    code: 29
+    comments: 4
+    blanks: 7
+    files: 3
+  Dockerfile:
+    code: 3
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 527
+    blanks: 204
+    files: 2
+total:
+  code: 51477
+  comments: 3325
+  blanks: 8393
+  files: 372
+---
+
+---
